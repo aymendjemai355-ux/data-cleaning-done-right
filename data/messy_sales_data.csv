@@ -1,0 +1,106 @@
+order_id,customer_name,purchase_date,amount,category,status
+ORD-6139,John DOE,2024.03.01,100.5,None,
+ORD-4665, djemai aymen ,2024-01-01,-50.0,  ELECTRONICS  ,Completed
+ORD-9056, djemai aymen ,2024-01-01,200.0,None,Completed
+ORD-7960,John DOE,01/02/2024,,None,Completed
+ORD-6883,AYMEN,01/02/2024,-50.0,None,Completed
+ORD-3261,,NaN,,  ELECTRONICS  ,Pending
+ORD-2566,Djemai Mohamed Aymen,2024-12-31,"300,50",electronics,
+ORD-5931,John DOE,NaN,100.5,books,COMPLETED
+ORD-7064,John DOE,NaN,50000.0,electronics,Pending
+ORD-4083,John DOE,2024-01-01,,  ELECTRONICS  ,
+ORD-7964,,2024-01-01,100.5,  ELECTRONICS  ,
+ORD-8956,,01/02/2024,50000.0,None,
+ORD-6027,AYMEN,01/02/2024,-50.0,electronics,Pending
+ORD-6336,Djemai Mohamed Aymen,2024-01-01,50000.0,books,Pending
+ORD-2203,Aymen Djemai,01/02/2024,200.0,Electronics,
+ORD-7056,John DOE,2024.03.01,"300,50",electronics,Pending
+ORD-3891,Doe John,2024-01-01,200.0,Electronics,COMPLETED
+ORD-2272,Djemai Mohamed Aymen,2024-12-31,,Books,Cancelled
+ORD-2644,AYMEN,NaN,-50.0,Books,
+ORD-4924,,NaN,50000.0,Electronics,Cancelled
+ORD-3252,AYMEN,2024.03.01,,electronics,Pending
+ORD-7256,,2024-01-01,-50.0,None,Pending
+ORD-1107,,2024-01-01,50000.0,Books,Pending
+ORD-6654,Doe John,2024-01-01,100.5,Electronics,COMPLETED
+ORD-4756, djemai aymen ,2024.03.01,50000.0,  ELECTRONICS  ,
+ORD-4409,Doe John,2024-12-31,200.0,None,COMPLETED
+ORD-2346, djemai aymen ,NaN,200.0,  ELECTRONICS  ,COMPLETED
+ORD-5693,John DOE,2024-01-01,50000.0,books,Cancelled
+ORD-2342,AYMEN,2024-01-01,"300,50",books,COMPLETED
+ORD-7759,Djemai Mohamed Aymen,01/02/2024,200.0,None,Cancelled
+ORD-9910,Djemai Mohamed Aymen,2024-01-01,,  ELECTRONICS  ,Cancelled
+ORD-3691,,2024-12-31,50000.0,Electronics,
+ORD-5508,AYMEN,2024-01-01,-50.0,  ELECTRONICS  ,Cancelled
+ORD-1405,Djemai Mohamed Aymen,2024-12-31,"300,50",electronics,Pending
+ORD-4683,Doe John,2024.03.01,,None,Pending
+ORD-8046,John DOE,2024-12-31,50000.0,  ELECTRONICS  ,COMPLETED
+ORD-4325,Djemai Mohamed Aymen,01/02/2024,100.5,electronics,Pending
+ORD-8977,AYMEN,2024.03.01,"300,50",  ELECTRONICS  ,COMPLETED
+ORD-9762,AYMEN,01/02/2024,100.5,Books,Cancelled
+ORD-1305,AYMEN,2024.03.01,200.0,Electronics,COMPLETED
+ORD-4292,AYMEN,2024-12-31,-50.0,Books,COMPLETED
+ORD-2275,Djemai Mohamed Aymen,2024.03.01,-50.0,None,Completed
+ORD-5257,,2024-01-01,100.5,None,Pending
+ORD-5501,John DOE,2024-01-01,100.5,electronics,Completed
+ORD-6303,Djemai Mohamed Aymen,NaN,,books,Completed
+ORD-1942,Djemai Mohamed Aymen,01/02/2024,100.5,electronics,COMPLETED
+ORD-9029,,2024.03.01,,books,
+ORD-2407,Aymen Djemai,2024.03.01,50000.0,books,Pending
+ORD-4192,Doe John,NaN,-50.0,electronics,Completed
+ORD-9043,Djemai Mohamed Aymen,2024-01-01,-50.0,Electronics,Pending
+ORD-2198,Aymen Djemai,NaN,200.0,  ELECTRONICS  ,Completed
+ORD-8862,John DOE,01/02/2024,50000.0,None,COMPLETED
+ORD-8865,Aymen Djemai,NaN,,Books,
+ORD-4757,Doe John,NaN,100.5,Electronics,COMPLETED
+ORD-4634,AYMEN,2024.03.01,200.0,electronics,Completed
+ORD-1480,AYMEN,NaN,"300,50",Electronics,COMPLETED
+ORD-5877,Djemai Mohamed Aymen,2024-12-31,"300,50",books,Completed
+ORD-5977, djemai aymen ,2024.03.01,"300,50",  ELECTRONICS  ,COMPLETED
+ORD-3284,Djemai Mohamed Aymen,NaN,200.0,  ELECTRONICS  ,Pending
+ORD-4192, djemai aymen ,01/02/2024,,Books,Completed
+ORD-9280,John DOE,2024-12-31,"300,50",electronics,Pending
+ORD-5986,Aymen Djemai,01/02/2024,,electronics,Completed
+ORD-8000,,2024.03.01,100.5,books,Completed
+ORD-8595, djemai aymen ,NaN,,electronics,Completed
+ORD-4633, djemai aymen ,01/02/2024,200.0,books,Completed
+ORD-2878,Djemai Mohamed Aymen,NaN,,electronics,Pending
+ORD-1334,Aymen Djemai,2024.03.01,"300,50",  ELECTRONICS  ,
+ORD-9160,,2024-12-31,200.0,Electronics,Pending
+ORD-3894,Aymen Djemai,2024-01-01,50000.0,books,COMPLETED
+ORD-7371,Djemai Mohamed Aymen,2024.03.01,50000.0,Electronics,Pending
+ORD-7904,Doe John,2024-12-31,,  ELECTRONICS  ,Completed
+ORD-5997,Djemai Mohamed Aymen,01/02/2024,100.5,None,
+ORD-1310,Doe John,01/02/2024,200.0,electronics,Cancelled
+ORD-6537,,2024-12-31,100.5,Books,Cancelled
+ORD-2835,Aymen Djemai,2024.03.01,-50.0,  ELECTRONICS  ,COMPLETED
+ORD-1232,AYMEN,NaN,50000.0,books,Pending
+ORD-6099,Doe John,01/02/2024,"300,50",None,Cancelled
+ORD-9094, djemai aymen ,2024.03.01,200.0,electronics,Pending
+ORD-8758,Doe John,2024-12-31,-50.0,Books,Pending
+ORD-3076,Djemai Mohamed Aymen,2024.03.01,100.5,electronics,Cancelled
+ORD-2808,AYMEN,2024-12-31,,Electronics,
+ORD-3781,,2024.03.01,200.0,None,Cancelled
+ORD-5890,AYMEN,2024-01-01,,  ELECTRONICS  ,COMPLETED
+ORD-7014, djemai aymen ,2024-01-01,,None,COMPLETED
+ORD-2931,,01/02/2024,50000.0,books,COMPLETED
+ORD-4353,Doe John,2024-01-01,50000.0,books,
+ORD-9957, djemai aymen ,NaN,50000.0,None,
+ORD-8028,AYMEN,NaN,100.5,None,Pending
+ORD-9189,John DOE,01/02/2024,200.0,electronics,Pending
+ORD-9311,,01/02/2024,100.5,electronics,Completed
+ORD-3892,John DOE,2024-01-01,100.5,  ELECTRONICS  ,Completed
+ORD-7195,AYMEN,2024.03.01,,None,Pending
+ORD-9713,Djemai Mohamed Aymen,2024-01-01,-50.0,  ELECTRONICS  ,Completed
+ORD-7381,Aymen Djemai,NaN,50000.0,Electronics,Cancelled
+ORD-3491, djemai aymen ,NaN,,books,
+ORD-2220,John DOE,2024-01-01,,Books,
+ORD-3359,,NaN,"300,50",None,Pending
+ORD-1692,AYMEN,2024.03.01,-50.0,Electronics,
+ORD-9592,John DOE,2024.03.01,200.0,books,Pending
+ORD-5064, djemai aymen ,01/02/2024,,  ELECTRONICS  ,Pending
+ORD-6139,John DOE,2024.03.01,100.5,None,
+ORD-4665, djemai aymen ,2024-01-01,-50.0,  ELECTRONICS  ,Completed
+ORD-9056, djemai aymen ,2024-01-01,200.0,None,Completed
+ORD-7960,John DOE,01/02/2024,,None,Completed
+ORD-6883,AYMEN,01/02/2024,-50.0,None,Completed
